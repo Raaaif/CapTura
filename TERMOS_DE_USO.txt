@@ -1,0 +1,42 @@
+TERMOS DE USO DO CAPTURA
+
+Última atualização: 17 de agosto de 2026
+
+1. ACEITAÇÃO
+Ao instalar, executar ou utilizar o CapTura, você declara que leu e concorda com estes Termos de Uso. Caso não concorde, não instale nem utilize o software.
+
+2. FINALIDADE DO SOFTWARE
+O CapTura é uma ferramenta local de captura de tela e marcação de imagens. Entre suas funções estão seleção de uma área da tela, criação de setas, linhas, retângulos, círculos, desenhos livres e textos, além de cópia e salvamento da imagem resultante.
+
+3. PROCESSAMENTO LOCAL E PRIVACIDADE
+O CapTura foi projetado para funcionar localmente no computador do usuário. O software não exige conta, banco de dados ou serviço em nuvem para realizar suas funções básicas e não envia automaticamente as capturas produzidas para servidores externos.
+
+Arquivos salvos, imagens copiadas e conteúdos capturados permanecem sob responsabilidade do usuário e podem ser processados posteriormente por outros aplicativos nos quais o usuário decidir colá-los, abri-los ou compartilhá-los.
+
+4. RESPONSABILIDADE DO USUÁRIO
+O usuário é responsável por utilizar o CapTura de acordo com as leis, políticas internas da organização, contratos, regras de confidencialidade e direitos de terceiros aplicáveis ao ambiente em que o programa for utilizado.
+
+O usuário não deve utilizar o CapTura para capturar, armazenar ou compartilhar informações às quais não possua autorização de acesso ou divulgação.
+
+5. AMBIENTES CORPORATIVOS
+A instalação ou execução do CapTura não substitui nem contorna políticas administrativas do Windows, ferramentas de segurança, antivírus, regras de TI ou controles definidos pela organização responsável pelo equipamento.
+
+Quando utilizado em equipamento corporativo, cabe ao usuário verificar se possui autorização para instalar ou executar o software.
+
+6. DISPONIBILIDADE E GARANTIAS
+O CapTura é fornecido no estado em que se encontra. Embora tenha sido desenvolvido para realizar capturas e marcações de forma confiável, não há garantia de funcionamento ininterrupto em todas as versões do Windows, configurações de múltiplos monitores, políticas corporativas, drivers ou ambientes de hardware.
+
+7. LIMITAÇÃO DE RESPONSABILIDADE
+Na extensão permitida pela legislação aplicável, o desenvolvedor não será responsável por perdas decorrentes do uso inadequado do software, exclusão acidental de arquivos, divulgação indevida de informações, incompatibilidades de sistema, interrupções ou decisões tomadas com base em capturas realizadas pelo programa.
+
+8. DISTRIBUIÇÃO E MODIFICAÇÃO
+A distribuição, alteração ou incorporação do CapTura em outros produtos deve respeitar as permissões concedidas pelo responsável pelo software e as licenças das bibliotecas de terceiros utilizadas pelo projeto.
+
+9. BIBLIOTECAS DE TERCEIROS
+O CapTura utiliza bibliotecas de terceiros, incluindo PySide6/Qt. Essas bibliotecas possuem seus próprios termos e licenças, que permanecem aplicáveis independentemente destes Termos de Uso.
+
+10. ATUALIZAÇÕES
+O software poderá receber correções, melhorias ou alterações de funcionamento em versões futuras. Estes Termos também poderão ser atualizados quando necessário.
+
+11. ACEITE NO INSTALADOR
+Ao selecionar a opção de aceite e prosseguir com a instalação, o usuário confirma sua concordância com estes Termos de Uso.

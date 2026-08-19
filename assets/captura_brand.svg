@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="700" viewBox="0 0 1800 700">
+  <defs>
+    <linearGradient id="cap" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e04cff"/><stop offset="1" stop-color="#6b35ff"/></linearGradient>
+    <linearGradient id="tura" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00e5ff"/><stop offset="1" stop-color="#1688ff"/></linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <g transform="translate(40,20) scale(.62)">
+    <g fill="none" stroke="url(#cap)" stroke-width="46" stroke-linecap="round" filter="url(#glow)"><path d="M180 320V180h140"/><path d="M704 180h140v140"/><path d="M844 704v140H704"/><path d="M320 844H180V704"/></g>
+    <path d="M690 292c-56-48-127-75-205-75-175 0-317 142-317 317s142 317 317 317c91 0 173-38 231-100l-92-86c-36 38-85 60-139 60-105 0-191-86-191-191s86-191 191-191c45 0 86 15 119 42z" fill="url(#tura)"/>
+    <path d="M548 488L842 608 715 664 785 811 704 850 634 701 532 810z" fill="#eff9ff" stroke="#c7eaff" stroke-width="18" stroke-linejoin="round"/>
+    <path d="M733 343l18 42 42 18-42 18-18 42-18-42-42-18 42-18z" fill="#dffcff"/>
+  </g>
+  <text x="665" y="388" font-family="Segoe UI,Arial,sans-serif" font-size="240" font-weight="800" fill="url(#cap)">Cap</text>
+  <text x="1080" y="388" font-family="Segoe UI,Arial,sans-serif" font-size="240" font-weight="800" fill="url(#tura)">Tura</text>
+  <text x="680" y="500" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="500" letter-spacing="10" fill="#8ca9c9">CAPTURE · MARQUE · COMPARTILHE</text>
+</svg>

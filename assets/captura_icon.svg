@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d84cff"/><stop offset="0.48" stop-color="#7b39ff"/><stop offset="1" stop-color="#00d9ff"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b35ff"/><stop offset="0.55" stop-color="#168cff"/><stop offset="1" stop-color="#00e3ff"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset="0.55" stop-color="#d9efff"/><stop offset="1" stop-color="#8cc8ff"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- capture corners -->
+  <g fill="none" stroke="url(#g1)" stroke-width="46" stroke-linecap="round" filter="url(#glow)">
+    <path d="M180 320V180h140"/><path d="M704 180h140v140"/><path d="M844 704v140H704"/><path d="M320 844H180V704"/>
+  </g>
+  <!-- ribbon C -->
+  <path d="M690 292c-56-48-127-75-205-75-175 0-317 142-317 317s142 317 317 317c91 0 173-38 231-100l-92-86c-36 38-85 60-139 60-105 0-191-86-191-191s86-191 191-191c45 0 86 15 119 42z" fill="url(#g2)" filter="url(#glow)"/>
+  <path d="M619 365c-35-25-78-39-124-39-119 0-216 97-216 216 0 84 48 157 118 192-58-32-97-94-97-165 0-104 84-188 188-188 47 0 90 17 123 45z" fill="#ffffff" opacity="0.18"/>
+  <!-- cursor -->
+  <path d="M548 488L842 608 715 664 785 811 704 850 634 701 532 810z" fill="url(#g3)" stroke="#dff4ff" stroke-width="18" stroke-linejoin="round" filter="url(#glow)"/>
+  <path d="M572 522L784 609 685 649 744 773 710 790 651 664 573 748z" fill="#ffffff" opacity="0.36"/>
+  <!-- sparkles -->
+  <path d="M733 343l18 42 42 18-42 18-18 42-18-42-42-18 42-18z" fill="#dffcff" filter="url(#glow)"/>
+  <circle cx="812" cy="318" r="17" fill="#00dcff" filter="url(#glow)"/>
+  <circle cx="801" cy="454" r="10" fill="#00dcff"/>
+</svg>
